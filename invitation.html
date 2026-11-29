@@ -32,7 +32,7 @@
   <p class="cadeau">Cadeau de bienvenue : 150 gemmes et une caisse élite.</p>
   <a class="bouton principal" id="store" href="https://apps.apple.com/app/id6834064642">Télécharger le jeu</a>
   <a class="bouton secondaire" id="ouvrir" href="clutchops://parrain">J'ai déjà le jeu : l'ouvrir</a>
-  <p class="note">Le code est copié : il s'appliquera tout seul au premier lancement du jeu. Sinon, saisis-le dans Profil → Code ami pendant ta première semaine.</p>
+  <p class="note">Le code est copié. Dans le jeu, pendant ta première semaine, ouvre Profil → Code ami et touche « Coller un code d'invitation », ou saisis-le à la main.</p>
 </main>
 <script>
   // Code de l'ami dans l'adresse : invitation.html?code=ABC123
@@ -41,7 +41,7 @@
   if (code) {
     document.getElementById('code').textContent = code;
     document.getElementById('ouvrir').href = 'clutchops://parrain?code=' + code;
-    // Copie pour le premier lancement (le jeu lit « CLUTCHOPS:ABC123 » une seule fois).
+    // Copie pour le premier lancement (le bouton « Coller un code d'invitation » du jeu lit « CLUTCHOPS:ABC123 »).
     var copier = function () { try { navigator.clipboard && navigator.clipboard.writeText('CLUTCHOPS:' + code); } catch (e) {} };
     copier();
     document.getElementById('store').addEventListener('click', copier);
